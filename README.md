@@ -42,10 +42,6 @@
   Xinxing Chen, Jian Huang<br>
   *2019 IEEE 4th International Conference on Advanced Robotics and Mechatronics (ICARM)*, 2019
 
-- **[Design and performance evaluation of a particle filter-based algorithm for smoke plume path tracking](https://doi.org/10.1109/ICARM.2019.8834337)**<br>
-  Xinxing Chen, Jian Huang<br>
-  *2019 IEEE 4th International Conference on Advanced Robotics and Mechatronics (ICARM)*, 2019
-
 - **[Particle source localization with a low-cost robotic sensor system: Algorithmic design and performance evaluation](https://doi.org/10.1109/JSEN.2020.3002273)**<br>
   Xinxing Chen, Ali Marjovi, Jian Huang, Alcherio Martinoli<br>
   *IEEE Sensors Journal*, 2020
