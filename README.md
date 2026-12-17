@@ -324,6 +324,10 @@
   Miao Wang, Bin Xin, Mengjie Jing, Yun Qu<br>
   *IEEE Transactions on Automation Science and Engineering*, 2025
 
+- **[Dynamic Mode-Switching Method for Multi-Robot Indoor Intermittent Source Seeking](https://doi.org/10.1142/S2301385028500653)**<br>
+  Miao Wang, Bin Xin, Yi Dong, Zhaofeng Du, Yufan Lu, Yun Qu<br>
+  *Unmanned Systems*, 2026
+
 ## Review
 
 - **[An evaluation of gas source localization algorithms for mobile robots](https://doi.org/10.1145/3378184.3378220)**<br>
